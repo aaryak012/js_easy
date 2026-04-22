@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 3 Web Dev Assignment (ES5 Edition)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Level 3 Web Dev Fundamentals</h1>
+        <p class="rules">Complete the 30 functions in <code>solution.js</code> to pass the tests. (Use classic JS, no ES6!)</p>
+        <div id="score-board">Passed: <span id="pass-count">0</span> / 30</div>
+    </header>
+
+    <main id="app-container">
+        <!-- Part 1: Logic & Math -->
+        <div class="question-box" id="q1"><h3>1. Is Odd</h3><p>Write <code>isOdd(num)</code>. Return true if the number is odd.</p></div>
+        <div class="question-box" id="q2"><h3>2. Min Number</h3><p>Write <code>getMin(a, b)</code>. Return the smaller of the two numbers.</p></div>
+        <div class="question-box" id="q3"><h3>3. Rectangle Area</h3><p>Write <code>getRectangleArea(w, h)</code>. Return the area of a rectangle.</p></div>
+        <div class="question-box" id="q4"><h3>4. Celsius to Fahrenheit</h3><p>Write <code>celsiusToFahrenheit(c)</code>. Return the converted temperature (c * 9/5 + 32).</p></div>
+
+        <!-- Part 2: String Manipulation -->
+        <div class="question-box" id="q5"><h3>5. Uppercase</h3><p>Write <code>toUpperCaseString(str)</code>. Return the entire string in uppercase.</p></div>
+        <div class="question-box" id="q6"><h3>6. First Character</h3><p>Write <code>getFirstChar(str)</code>. Return the first character of the string.</p></div>
+        <div class="question-box" id="q7"><h3>7. Trim String</h3><p>Write <code>trimString(str)</code>. Return the string with whitespace removed from both ends.</p></div>
+        <div class="question-box" id="q8"><h3>8. Ends With</h3><p>Write <code>checkEndsWith(str, char)</code>. Return true if the string ends with the given character.</p></div>
+
+        <!-- Part 3: Arrays -->
+        <div class="question-box" id="q9"><h3>9. Last Item</h3><p>Write <code>getLastItem(arr)</code>. Return the very last item in the array.</p></div>
+        <div class="question-box" id="q10"><h3>10. Pop Item</h3><p>Write <code>popItem(arr)</code>. Remove the last item from the array and return that item.</p></div>
+        <div class="question-box" id="q11"><h3>11. Get Evens</h3><p>Write <code>getEvens(arr)</code>. Return a new array of only even numbers.</p></div>
+        <div class="question-box" id="q12"><h3>12. Employee Names</h3><p>Write <code>getEmployeeNames(emps)</code>. Return an array of just the employee names.</p></div>
+        <div class="question-box" id="q13"><h3>13. Multiply Array</h3><p>Write <code>multiplyArray(arr)</code>. Return the product of all numbers multiplied together.</p></div>
+
+        <!-- Part 4: Advanced DOM -->
+        <div class="question-box" id="q14"><h3>14. Count Divs</h3><p>Write <code>countDivs(el)</code>. Return the number of <code>&lt;div&gt;</code> tags inside the element.</p></div>
+        <div class="question-box" id="q15"><h3>15. Remove Class</h3><p>Write <code>removeClass(el, className)</code>. Remove the specified class name from the element.</p></div>
+        <div class="question-box" id="q16"><h3>16. Create Link</h3><p>Write <code>createLink(text, url)</code>. Return an <code>&lt;a&gt;</code> element with the text and href set.</p></div>
+        <div class="question-box" id="q17"><h3>17. Get Input Value</h3><p>Write <code>getInputValue(el)</code>. Return the current text value of an input element.</p></div>
+        <div class="question-box" id="q18"><h3>18. Set Text Color</h3><p>Write <code>setTextColor(el, color)</code>. Change the inline style color of the element.</p></div>
+        <div class="question-box" id="q19"><h3>19. Remove Element</h3><p>Write <code>removeElement(el)</code>. Completely remove the element from the DOM.</p></div>
+        <div class="question-box" id="q20"><h3>20. Click Alert</h3><p>Write <code>addClickAlert(el, msg)</code>. Add a click event listener that triggers <code>window.alert(msg)</code>.</p></div>
+
+        <!-- Part 5: Objects -->
+        <div class="question-box" id="q21"><h3>21. Has Property</h3><p>Write <code>hasProp(obj, key)</code>. Return true if the object has the specified key directly on it.</p></div>
+        <div class="question-box" id="q22"><h3>22. Get Values</h3><p>Write <code>getObjValues(obj)</code>. Return an array of all the <i>values</i> inside the object.</p></div>
+        <div class="question-box" id="q23"><h3>23. Clone Object</h3><p>Write <code>cloneObject(obj)</code>. Return a brand new object with the exact same properties.</p></div>
+        <div class="question-box" id="q24"><h3>24. Employee Dept</h3><p>Write <code>getEmployeeDept(emp)</code>. Return <code>job.department</code> or "Unassigned" if missing.</p></div>
+        <div class="question-box" id="q25"><h3>25. Add Full Name</h3><p>Write <code>addFullName(obj, first, last)</code>. Set <code>obj.fullName = first + ' ' + last</code>, return obj.</p></div>
+
+        <!-- Part 6: Storage & JSON -->
+        <div class="question-box" id="q26"><h3>26. Clear Storage</h3><p>Write <code>clearAllData()</code>. Completely clear all items in <code>localStorage</code>.</p></div>
+        <div class="question-box" id="q27"><h3>27. Storage Length</h3><p>Write <code>getStorageLength()</code>. Return the number of items currently in <code>localStorage</code>.</p></div>
+        <div class="question-box" id="q28"><h3>28. Save JSON</h3><p>Write <code>saveJSON(key, obj)</code>. Stringify the object and save it to <code>localStorage</code>.</p></div>
+        <div class="question-box" id="q29"><h3>29. Load JSON</h3><p>Write <code>loadJSON(key)</code>. Retrieve string from <code>localStorage</code>, parse it, and return the object.</p></div>
+        <div class="question-box" id="q30"><h3>30. Is Valid JSON</h3><p>Write <code>isValidJSON(str)</code>. Return true if string can be parsed safely, otherwise false.</p></div>
+    </main>
+
+    <script src="solution.js"></script>
+    <script src="tester.js"></script>
+</body>
+</html>
